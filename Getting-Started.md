@@ -13,7 +13,7 @@ Comet is a few things:
 1. Install the Comet Project Templates
 
 ```
-dotnet new -i Comet.Templates.Multiplatform.0.0.1.nupkg
+dotnet new -i https://www.nuget.org/packages/Clancey.Comet.Templates.Multiplatform/0.0.1
 ```
 
 2. Start a New Project
