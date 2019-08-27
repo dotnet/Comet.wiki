@@ -8,4 +8,6 @@ Comet is a .NET experiment exploring ways in which we might leverage C# and Mode
 
 Comet is a **proof of concept**. There is **no official support**. Use at your own Risk. And **HAVE FUN**!
 
+![](https://media.giphy.com/media/2wfDH6nZQ58DS/giphy.gif)
+
 
