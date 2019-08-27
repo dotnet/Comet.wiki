@@ -1,1 +1,5 @@
 Welcome to the Comet wiki!
+
+Comet is a .NET experiment exploring ways in which we might leverage C# and Model-View-Update to deliver a lightweight developer experience for reaching any platform.
+
+[![Video Demo](http://img.youtube.com/vi/-Ieg9UadN8s/0.jpg)](http://www.youtube.com/watch?v=-Ieg9UadN8s)
