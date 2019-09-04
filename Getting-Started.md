@@ -55,6 +55,8 @@ With dotnet cli:
 dotnet restore
 ```
 
+NOTE: you may need to run this targeting both projects, the library and the iOS, by running it within the iOS folder as well.  
+
 4. Ride the Comet!
 
 Start debugging. With the Comet Debug extension installed you can type `CMD + Return`.
