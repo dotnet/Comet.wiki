@@ -25,7 +25,7 @@ dotnet new -i Clancey.Comet.Templates.Multiplatform
 
 2. Install the VS Code Extension
 
-Browse the VS Code marketplace for `Comet Debug` and install it.
+Download the [VS Code extension (visx) from here](https://github.com/Clancey/Comet/releases). To install in VS Code go to the "..." or the command option and select "Install from VISX". Browse for the downloaded VISX and install it.
 
 ## Time to Ride!
 
