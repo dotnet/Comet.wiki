@@ -8,7 +8,7 @@ Currently the best experience is on macOS with VS Code and building for iOS.
 ## Pre-Requisites
 
 1. Visual Studio Code
-2. .NET Core 3.0
+2. .NET Core
 3. Platform install
 	1. IOS - install the latest version of Xcode and Xamarin.iOS
 	2. Android - install the latest version of Xamarin.Android
@@ -55,7 +55,7 @@ With dotnet cli:
 dotnet restore
 ```
 
-NOTE: you may need to run this targeting both projects, the library and the iOS, by running it within the iOS folder as well.  
+NOTE: you may need to run this targeting both projects, the library and the iOS, by running it within the iOS folder as well. Alternatively use `msbuild /t:restore`. 
 
 4. Ride the Comet!
 
