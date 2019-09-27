@@ -25,7 +25,7 @@ dotnet new -i Clancey.Comet.Templates.Multiplatform
 
 2. Install the VS Code Comet Debug extension
 
-Install the [Comet Debug from the Marketplace]https://marketplace.visualstudio.com/items?itemName=Clancey.comet-debug).
+Install the [Comet Debug from the Marketplace](https://marketplace.visualstudio.com/items?itemName=Clancey.comet-debug).
 
 ## Time to Ride!
 
