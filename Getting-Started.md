@@ -32,7 +32,7 @@ Install the [Comet Debug from the Marketplace](https://marketplace.visualstudio.
 1. Start a New Project
 
 ```
-dotnet new comet-app -n RideTheComet
+dotnet new comet -n RideTheComet
 ```
 
 2. Open the Project in VS Code
