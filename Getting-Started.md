@@ -3,15 +3,26 @@ Comet is a few things:
 * a platform agnostic UI toolkit
 * a programming pattern 
 
-Currently the best experience is on macOS with VS Code and building for iOS.
 
-## Pre-Requisites
+## Installing with .NET MAUI Check Tool
 
-1. Visual Studio Code
-2. .NET Core
-3. Platform install
-	1. IOS - install the latest version of Xcode and Xamarin.iOS
-	2. Android - install the latest version of Xamarin.Android
+This is a community supported, open source, global dotnet tool intended to help evaluation your development environment and help you install / configure everything you need to build a .NET MAUI application.
+
+Install: `dotnet tool install -g redth.net.maui.check`
+
+Run: `maui-check --preview`
+
+This will evaluate your environment and in most cases optionally install / configure missing components for you, such as:
+
+* OpenJdk / AndroidSDK
+* .NET 6 Preview SDK
+* .NET MAUI / iOS / Android workloads and packs
+* .NET MAUI Templates
+* Workload Resolver .sentinel files for dotnet and Visual Studio Windows/Mac
+* Currently does not install workloads required for WinUI3
+
+For more information and source code, visit [redth/dotnet-maui-check](https://github.com/redth/dotnet-maui-check)
+
 
 ## To Make Your Ride More Enjoyable
 
@@ -27,37 +38,27 @@ dotnet new -i Clancey.Comet.Templates.Multiplatform
 
 Install the [Comet Debug from the Marketplace](https://marketplace.visualstudio.com/items?itemName=Clancey.comet-debug).
 
-## Time to Ride!
-
-1. Start a New Project
+## Start a New Project
 
 ```
 dotnet new comet -n RideTheComet
 ```
 
-2. Open the Project in VS Code
+## .NET MAUI
+
+To launch the .NET MAUI project, you will need to specify a `$(TargetFramework)` via the `-f` switch:
+
+    dotnet build RideTheComet -t:Run -f net6.0-android
+    dotnet build RideTheComet -t:Run -f net6.0-ios
+    dotnet build RideTheComet -t:Run -f net6.0-maccatalyst
+
+## Using VS Code
 
 ```
 code RideTheComet
 ```
 
-3. Restore the NuGets for your library project and the iOS project. 
-
-VS Code will often prompt you to restore, however you can restore a few other ways.
-
-With VS Code commands:
-
-> Type `SHFT+CMD+P` and type restore to choose the restore command.
-
-With dotnet cli:
-
-```
-dotnet restore
-```
-
-NOTE: you may need to run this targeting both projects, the library and the iOS, by running it within the iOS folder as well. Alternatively use `msbuild /t:restore`. 
-
-4. Ride the Comet!
+Ride the Comet!
 
 Start debugging. With the Comet Debug extension installed you can type `CMD + Return`.
 
