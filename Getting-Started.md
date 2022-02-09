@@ -8,20 +8,18 @@ Comet is a few things:
 
 This is a community supported, open source, global dotnet tool intended to help evaluation your development environment and help you install / configure everything you need to build a .NET MAUI application.
 
-Install: `dotnet tool install -g redth.net.maui.check`
 
-Run: `maui-check --preview`
+Install Maui:
 
-This will evaluate your environment and in most cases optionally install / configure missing components for you, such as:
+Current Comet stable requires preview 11.
 
-* OpenJdk / AndroidSDK
-* .NET 6 Preview SDK
-* .NET MAUI / iOS / Android workloads and packs
-* .NET MAUI Templates
-* Workload Resolver .sentinel files for dotnet and Visual Studio Windows/Mac
-* Currently does not install workloads required for WinUI3
-
-For more information and source code, visit [redth/dotnet-maui-check](https://github.com/redth/dotnet-maui-check)
+```
+dotnet workload install android ios maccatalyst tvos macos maui wasm-tools `
+            --from-rollback-file https://aka.ms/dotnet/maui/preview.11.json  `
+            --source https://aka.ms/dotnet6/nuget/index.json `
+            --source https://api.nuget.org/v3/index.json
+            
+ ``` 
 
 
 ## To Make Your Ride More Enjoyable
