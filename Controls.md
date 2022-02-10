@@ -154,8 +154,41 @@ new Image("comet_logo.png")
 
 <img src="Images/Controls/Image-ios.png" width="200" />
 
+### ListView<T>
 
-### ListView
+Displays a scrollable Vertical list of items.
+ListView<T> can be virtualized, or passed in an existing ICollection.
+
+**Constructor Parameters**
+
+| Name | Type | Description |
+| --------------- | --------------- | --------------- |
+| Items | ICollection | Optional, can be virtualized instead. If this is an ObservableCollection, the List will auto update.|
+
+
+Example: 
+
+Virtualized
+
+```cs
+new ListView<int>
+	{
+		Count = () => 100,
+		ItemFor = (i) => i,
+		ViewFor = (i) => new Text($"{i}")
+	};
+```
+
+Using List<T>
+```cs
+new ListView<int>(Enumerable.Range(0,100).ToList())
+	{
+		ViewFor = (i) => new Text($"{i}")
+	};
+```
+
+<img src="Images/Controls/ListView-ios.png" width="200" />
+
 ### ProgressBar
 ### RefreshView
 ### ScrollView
