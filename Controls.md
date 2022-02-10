@@ -78,6 +78,25 @@ new Button("Click me!",()=> Console.WriteLine("I was clicked"))
 
 <img src="Images/Controls/Button-ios.png" width="200" />
 
+
+### ActivityIndicator
+
+Displays a loading indicator.
+
+**Constructor Parameters**
+
+| Name | Type | Description |
+| --------------- | --------------- | --------------- |
+
+
+Example: 
+
+```cs
+new ActivityIndicator()
+```
+
+<img src="Images/Controls/ActivityIndicator-ios.png" width="200" />
+
 ### CheckBox
 
 **Constructor Parameters**
@@ -136,7 +155,6 @@ new Image("comet_logo.png")
 <img src="Images/Controls/Image-ios.png" width="200" />
 
 
-### IndicatorView
 ### ListView
 ### ProgressBar
 ### RefreshView
