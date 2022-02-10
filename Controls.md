@@ -115,3 +115,57 @@ new DatePicker(DateTime.Today)
 ```
 
 <img src="Images/Controls/DatePicker-ios.png" width="200" />
+
+### Image
+
+Displays an image.
+
+**Constructor Parameters**
+
+| Name | Type | Description |
+| --------------- | --------------- | --------------- |
+| ImageSource | String,ImageSource | This value can be a string or an ImageSource. If its a string it can be a file path or url |
+
+
+Example: 
+
+```cs
+new Image("comet_logo.png")
+```
+
+<img src="Images/Controls/Image-ios.png" width="200" />
+
+
+### IndicatorView
+### ListView
+### ProgressBar
+### RefreshView
+### ScrollView
+### SearchBar
+### SecureField
+### ShapeView
+### Slider
+### Spacer
+### Stepper
+### TabView
+### TextEditor
+### TextField
+### TimePicker
+### Toggle
+### WebView
+
+
+## Layouts
+
+### HStack
+
+### VStack
+
+### ZStack
+
+### HGrid
+
+### VGrid
+
+### Grid
+
