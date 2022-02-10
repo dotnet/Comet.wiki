@@ -1,5 +1,5 @@
 ## Comet Controls
-Controls in Comet are light weight. In order to keep them lightweight, each control has only 1-2 readonly properties. These are passed in through the constructor.
+Controls in Comet are light weight. In order to keep them lightweight, each control has only 1-2 readonly Constructor Parameters. These are passed in through the constructor.
 
 
 ### View
@@ -41,7 +41,7 @@ class MyView : View
 
 Text is used to display a string on the screen.
 
-Properties
+**Constructor Parameters**
 
 | Name | Type | Description |
 | --------------- | --------------- | --------------- |
@@ -62,12 +62,12 @@ new Text("Hello World")
 
 A button is used to display a string on the screen.
 
-Properties
+**Constructor Parameters**
 
 | Name | Type | Description |
 | --------------- | --------------- | --------------- |
 | Text | String | The text value to be displayed |
-| Callback | Action | The action that fires when clicked/tapped |
+| Clicked | Action | The action that fires when clicked/tapped |
 
 
 Example: 
@@ -77,3 +77,41 @@ new Button("Click me!",()=> Console.WriteLine("I was clicked"))
 ```
 
 <img src="Images/Controls/Button-ios.png" width="200" />
+
+### CheckBox
+
+**Constructor Parameters**
+
+| Name | Type | Description |
+| --------------- | --------------- | --------------- |
+| IsChecked | bool | Toggles the checked state |
+
+Example: 
+
+```cs
+new CheckBox(true)
+```
+
+<img src="Images/Controls/CheckBox-ios.png" width="200" />
+
+
+### DatePicker
+
+A Datepicker.
+
+**Constructor Parameters**
+
+| Name | Type | Description |
+| --------------- | --------------- | --------------- |
+| Date | DateTime | The current value |
+| MinimumDate | DateTime | The Minimum value |
+| MaximumDate | DateTime | The Maximum value |
+
+
+Example: 
+
+```cs
+new DatePicker(DateTime.Today)
+```
+
+<img src="Images/Controls/DatePicker-ios.png" width="200" />
