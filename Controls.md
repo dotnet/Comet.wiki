@@ -33,9 +33,8 @@ class MyView : View
 
 ```
 
-Output:
 
-<img src="Images/Controls/Views.png" width="200" />
+<img src="Images/Controls/Views-ios.png" width="200" />
 
 
 ### Text
@@ -56,6 +55,9 @@ new Text("Hello World")
 ```
 
 
+<img src="Images/Controls/Views-ios.png" width="200" />
+
+
 ### Button
 
 A button is used to display a string on the screen.
@@ -73,3 +75,5 @@ Example:
 ```cs
 new Button("Click me!",()=> Console.WriteLine("I was clicked"))
 ```
+
+<img src="Images/Controls/Button-ios.png" width="200" />
