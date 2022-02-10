@@ -1,10 +1,10 @@
 ## Comet Controls
-Controls in Comet are light weight. In order to keep them lightweight, each control has only 1-2 readonly Constructor Parameters. These are passed in through the constructor.
+Controls in Comet are lightweight. In order to keep them lightweight, each control has only 1-2 read-only constructor parameters. 
 
 
 ### View
 
-View is the base type for all UI in Comet. Views are composable and can have a Body. The body can be specified by the `[Body]` attribute, or by setting the Body Function;
+`View` is the base type for all UI in Comet. Views are composable and can have a `Body`. The body can be specified by the `[Body]` attribute, or by setting the `Body` function.
 
 Attribute: 
 
