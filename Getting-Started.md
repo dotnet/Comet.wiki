@@ -11,11 +11,11 @@ This is a community supported, open source, global dotnet tool intended to help 
 
 Install Maui:
 
-Current Comet stable requires preview 11.
+Current Comet stable requires preview 13.
 
 ```
 dotnet workload install android ios maccatalyst tvos macos maui wasm-tools `
-            --from-rollback-file https://aka.ms/dotnet/maui/preview.11.json  `
+            --from-rollback-file https://aka.ms/dotnet/maui/preview.13.json  `
             --source https://aka.ms/dotnet6/nuget/index.json `
             --source https://api.nuget.org/v3/index.json
             
