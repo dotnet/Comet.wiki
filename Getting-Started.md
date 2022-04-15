@@ -14,10 +14,9 @@ Install Maui:
 Current Comet stable requires preview 13.
 
 ```
-dotnet workload install android ios maccatalyst tvos macos maui wasm-tools `
-            --from-rollback-file https://aka.ms/dotnet/maui/preview.13.json  `
-            --source https://aka.ms/dotnet6/nuget/index.json `
-            --source https://api.nuget.org/v3/index.json
+dotnet workload install maui `
+  --from-rollback-file https://aka.ms/dotnet/maui/6.0.300/rc.1.json `
+  --source https://api.nuget.org/v3/index.json
             
  ``` 
 
