@@ -4,22 +4,6 @@ Comet is a few things:
 * a programming pattern 
 
 
-## Installing with .NET MAUI Check Tool
-
-This is a community supported, open source, global dotnet tool intended to help evaluation your development environment and help you install / configure everything you need to build a .NET MAUI application.
-
-
-Install Maui:
-
-Current Comet stable requires preview 13.
-
-```
-dotnet workload install maui `
-  --from-rollback-file https://aka.ms/dotnet/maui/6.0.300/rc.1.json `
-  --source https://api.nuget.org/v3/index.json
-            
- ``` 
-
 
 ## To Make Your Ride More Enjoyable
 
