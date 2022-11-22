@@ -29,9 +29,9 @@ dotnet new comet -n RideTheComet
 
 To launch the .NET MAUI project, you will need to specify a `$(TargetFramework)` via the `-f` switch:
 
-    dotnet build RideTheComet -t:Run -f net6.0-android
-    dotnet build RideTheComet -t:Run -f net6.0-ios
-    dotnet build RideTheComet -t:Run -f net6.0-maccatalyst
+    dotnet build RideTheComet -t:Run -f net7.0-android
+    dotnet build RideTheComet -t:Run -f net7.0-ios
+    dotnet build RideTheComet -t:Run -f net7.0-maccatalyst
 
 ## Using VS Code
 
